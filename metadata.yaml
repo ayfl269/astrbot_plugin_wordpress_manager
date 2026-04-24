@@ -1,0 +1,5 @@
+name: "wordpress_manager"
+version: "1.0.0"
+author: "Yachiyo"
+desc: "WordPress 博客管理插件"
+repo: "https://github.com/ayfl269/astrbot_plugin_wordpress_manager"

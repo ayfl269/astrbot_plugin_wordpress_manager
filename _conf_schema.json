@@ -1,0 +1,32 @@
+{
+  "wordpress_url": {
+    "type": "string",
+    "title": "WordPress 站点地址 (URL)",
+    "description": "WordPress 站点的完整访问地址，例如 https://example.com 或 http://192.168.1.100",
+    "default": "https://example.com"
+  },
+  "wordpress_username": {
+    "type": "string",
+    "title": "WordPress 用户名",
+    "description": "WordPress 后台管理员账号的用户名",
+    "default": ""
+  },
+  "wordpress_password": {
+    "type": "string",
+    "title": "WordPress 应用密码",
+    "description": "在 WordPress 后台 -> 用户 -> 个人资料 -> 应用密码 中生成的密码。不要使用登录密码。",
+    "default": ""
+  },
+  "wordpress_user_agent": {
+    "type": "string",
+    "title": "自定义 User-Agent (可选)",
+    "description": "自定义 HTTP 请求的 User-Agent。留空则使用默认 UA。可用于绕过某些 UA 限制。",
+    "default": ""
+  },
+  "wordpress_enable_shuoshuo": {
+    "type": "bool",
+    "title": "启用说说功能 (Argon 主题专用)",
+    "description": "是否启用 Argon 主题的说说功能。仅在安装 Argon 主题时启用，使用其他主题请关闭此选项。",
+    "default": false
+  }
+}
